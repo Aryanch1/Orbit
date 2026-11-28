@@ -6,7 +6,7 @@ people, trending tags, and a caption helper that suggests three captions
 for every post.
 
 **Figma design:** https://www.figma.com/design/wXk4oIiuwTYzCaMyK8Bcml
-**Live web app:** https://orbit.vercel.app
+**Live web app:** https://orbitmoments.vercel.app
 **License:** MIT — Copyright (c) 2026 Aryanmouli Cherupalli
 
 ## Who it helps
